@@ -24,14 +24,16 @@
 }
 
 .Header {
-  min-height: 78px;
-  padding: 14px 28px;
+  height: $header-height;
+  min-height: $header-height;
+  padding: 10px 28px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
   border-bottom: 1px solid $black;
-  background: $background;
+  background: $black;
+  color: $white;
   font-family: "Suisse Intl Condensed", sans-serif;
   font-size: 18px;
   font-weight: 400;
@@ -205,14 +207,14 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: 28px;
+  gap: 64px;
   min-width: 0;
   padding: var(--guided-intro-padding);
   border-right: 1px solid $black;
 }
 
 .Eyebrow {
-  margin: 0 0 22px;
+  margin: 0 0 8px;
   font-family: "Suisse Intl Mono", monospace;
   font-size: 14px;
   line-height: 1.2;
@@ -460,7 +462,6 @@
 
 @media (max-width: 999px) {
   .Header {
-    min-height: 57px;
     padding: 10px 48px 10px 18px;
 
     nav {

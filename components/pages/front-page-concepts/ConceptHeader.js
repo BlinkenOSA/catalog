@@ -5,7 +5,7 @@ import style from "./FrontPageConcepts.module.scss";
 const ConceptHeader = () => (
     <header className={style.Header}>
         <a className={style.Brand} href="/" aria-label="Blinken OSA Archivum catalog home">
-            <img src="/images/osa-logo.svg" alt="Blinken OSA Archivum" />
+            <img src="/images/osa-logo-white.svg" alt="Blinken OSA Archivum" />
             <span>Catalog</span>
         </a>
         <nav aria-label="Main navigation">
@@ -14,7 +14,7 @@ const ConceptHeader = () => (
             <a href="/registration">Register</a>
         </nav>
         <div className={style.MobileMenu}>
-            <MenuMobile buttonTheme="dark" />
+            <MenuMobile />
         </div>
     </header>
 );

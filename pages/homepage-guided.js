@@ -135,7 +135,7 @@ const GuidedHomepage = ({quickFacts}) => (
                 </div>
                 <aside className={style.GuidedAside} aria-labelledby="hierarchy-title">
                     <p className={style.Eyebrow}>How an archive is organized</p>
-                    <h2 id="hierarchy-title">From collection to file or item</h2>
+                    <h2 id="hierarchy-title">From collection<br/>to file or item</h2>
                     <p>Archival arrangement is hierarchical. Start broad for context, then move down through the levels to find individual records.</p>
                     <HierarchyGuide />
                     <Button link="/researchers-guide" text="How to use the catalog" theme="dark"
