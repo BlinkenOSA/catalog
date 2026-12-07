@@ -92,7 +92,23 @@
 
 .AccessScreenshot {
   width: 100%;
-  margin: 0;
+  margin-block: 0;
+  margin-inline: auto;
+}
+
+.AccessScreenshotPair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  max-inline-size: 660px;
+  margin: 0 auto 20px;
+
+  > .AccessScreenshot {
+    flex: 1 1 240px;
+    min-inline-size: 0;
+  }
 }
 
 .UnitButtonsWrap {
@@ -195,5 +211,86 @@
   &:hover {
     cursor: pointer;
     background-color: $yellow;
+  }
+}
+
+
+.AuthenticatorTableWrapper {
+  max-inline-size: 100%;
+  overflow: auto;
+  margin-block-end: 20px;
+
+  &:focus-visible {
+    outline: 2px solid $black;
+    outline-offset: 3px;
+  }
+}
+
+.AuthenticatorTable {
+  inline-size: 100%;
+  min-inline-size: 640px;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+
+  caption {
+    text-align: left;
+    font-weight: 700;
+    padding-block-end: 10px;
+  }
+
+  th, td {
+    padding: 12px;
+    border-block-end: 1px solid $data-line;
+    vertical-align: middle;
+  }
+
+  thead th {
+    background: $background;
+  }
+
+  tbody th {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    background: $white;
+    max-inline-size: 160px;
+  }
+}
+
+.StoreDownload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 44px;
+  padding-inline: 12px;
+  border-radius: 6px;
+  background: $black;
+  color: $white;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+
+  svg {
+    inline-size: 20px;
+    block-size: 20px;
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    background: $disabled-label;
+  }
+}
+
+.DesktopDownload {
+  color: inherit;
+  text-underline-offset: 3px;
+
+  span {
+    display: block;
+    margin-block-start: 4px;
+    font-size: 12px;
+    white-space: nowrap;
   }
 }
