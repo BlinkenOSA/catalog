@@ -1,5 +1,5 @@
 import React from 'react';
-import style from "./styles.module.scss"
+import style from "../styles.module.scss"
 import {FiInfo} from "react-icons/fi";
 import {AiOutlineClose} from "react-icons/ai";
 

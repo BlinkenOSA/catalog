@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from "next/link";
-import style from "./styles.module.scss"
+import style from "../styles.module.scss"
 
 const Catalog = () => {
     return (

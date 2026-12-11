@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaApple, FaGooglePlay } from 'react-icons/fa';
 import Image from "next/image";
-import style from "./styles.module.scss";
+import style from "../styles.module.scss";
 
 const authenticatorApps = [
     {

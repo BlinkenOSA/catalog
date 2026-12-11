@@ -1,9 +1,9 @@
 import React, {useState} from 'react';
-import style from "./styles.module.scss"
-import CartButton from "../../../cart/CartButton";
+import style from "../styles.module.scss"
+import CartButton from "../../../../cart/CartButton";
 import Image from "next/image";
-import AvailabilityButton from "../../search/results/parts/buttons/AvailabilityButton";
-import AccessRightsButton from "../../search/parts/AccessRightsButton";
+import AvailabilityButton from "../../../search/results/parts/buttons/AvailabilityButton";
+import AccessRightsButton from "../../../search/parts/AccessRightsButton";
 
 
 const Request = ({isMobile}) => {

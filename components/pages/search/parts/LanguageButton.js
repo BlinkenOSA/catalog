@@ -1,7 +1,7 @@
-import React, {useEffect, useState} from 'react';
+import React from 'react';
 import style from './LanguageButton.module.scss';
 
-const LanguageButton = ({name='language-selector', selectedLanguage, onLanguageChange, originalLanguage}) => {
+const LanguageButton = ({name='language-selector', selectedLanguage, onLanguageChange, originalLanguage, ariaLabel}) => {
     const onChange = (checked) => {
         onLanguageChange(checked ? originalLanguage : 'EN')
     }
@@ -11,6 +11,7 @@ const LanguageButton = ({name='language-selector', selectedLanguage, onLanguageC
             <input
                 type="checkbox"
                 id={name}
+                aria-label={ariaLabel}
                 checked={!(selectedLanguage === 'EN')}
                 onChange={e => onChange(e.target.checked)}
             />

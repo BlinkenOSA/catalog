@@ -1,4 +1,4 @@
-import style from "./styles.module.scss"
+import style from "../styles.module.scss"
 import React from "react";
 
 const Terminology = () => {

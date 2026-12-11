@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from "next/link";
-import style from "./styles.module.scss"
-import PrimaryTypeButton from "../../search/parts/PrimaryTypeButton";
+import style from "../styles.module.scss"
+import PrimaryTypeButton from "../../../search/parts/PrimaryTypeButton";
 import {HiOutlineArrowNarrowRight, HiOutlineArrowNarrowDown} from 'react-icons/hi'
 
 

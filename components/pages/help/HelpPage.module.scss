@@ -1,5 +1,20 @@
 @import "../../../styles/variables";
 
+.LanguageSelector {
+  display: flex;
+  margin-block-end: 15px;
+  margin-inline: 20px;
+
+  &.Mobile {
+    margin-inline: 10px;
+  }
+
+  input:focus-visible + span {
+    outline: 2px solid $black;
+    outline-offset: 3px;
+  }
+}
+
 .ContentWrapper {
   display: flex;
 
@@ -21,13 +36,15 @@
     }
 
     li {
-      height: 35px;
+      min-height: 35px;
       border-bottom: $border-width solid $black;
       font-size: 16px;
       line-height: 35px;
 
       a {
-        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         color: inherit;
         text-decoration: none;
       }
@@ -41,12 +58,12 @@
       }
 
       .Button {
+        flex-shrink: 0;
         position: relative;
-        top: 17px;
-        right: -10px;
+        margin-inline-end: 10px;
         width: 30px;
         height: 30px;
-        transform: translate(-50%, -50%) rotate(0deg);
+        transform: rotate(0deg);
         cursor: pointer;
         z-index: 100;
         transition: 0.8s cubic-bezier(0.2, 0.6, 0.3, 1.1);
